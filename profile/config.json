@@ -1,0 +1,40 @@
+{
+  "name": "Vignesh M",
+  "username": "vignesh-swe-dev",
+  "roles": ["Full Stack AI Engineer", "React.js Developer", "Node.js Backend Developer", "Building with Gemini API"],
+  "location": "Salem, Tamil Nadu, India",
+  "college": "B.E. CSE, The Kavery Engineering College, 2026",
+  "learning": "",
+  "goal": "Open to entry-level Full Stack AI Engineer roles",
+  "status": "open to work",
+  "chat": [
+    ["Who are you?", "Vignesh M, a Computer Science graduate from Salem (CGPA 8.23)."],
+    ["What do you do right now?", "Full Stack Developer Intern at ThinkInfo Expert Solutions since Jul 2025."],
+    ["What have you shipped at work?", "The React.js frontend for all modules of a live courier and logistics platform, plus backend REST modules."],
+    ["What are you looking for?", "An entry-level Full Stack AI Engineer role. Let's talk!"]
+  ],
+  "stack": [
+    {"title": "// frontend", "color": "#FF8A3D", "tools": [["JavaScript","javascript"],["TypeScript","typescript"],["HTML5","html5"],["CSS","css"],["React","react"],["Next.js","nextdotjs"],["Vite","vite"],["Tailwind CSS","tailwindcss"],["Bootstrap","bootstrap"],["Recharts","","Charts"]]},
+    {"title": "// backend + data", "color": "#FFD45C", "tools": [["Python","python"],["Node.js","nodedotjs"],["Express","express"],["Flask","flask"],["Socket.IO","socketdotio"],["REST APIs","","REST"],["MySQL","mysql"],["MongoDB","mongodb"],["Zod","zod"],["Gemini API","googlegemini"]]},
+    {"title": "// security + tools", "color": "#8FD694", "tools": [["JWT","jsonwebtokens"],["bcrypt","","bcrypt"],["Role-based access","","RBAC"],["Rate limiting","","429"],["Git","git"],["GitHub","github"],["Postman","postman"],["MySQL Workbench","","WB"],["pytest","pytest"],["AWS Cloud Essentials","","AWS"]]}
+  ],
+  "platforms": [
+    {"name": "LeetCode", "slug": "leetcode", "url": "", "handle": "", "solved": null, "goal": 300},
+    {"name": "CodeChef", "slug": "codechef", "url": "", "handle": "", "solved": null, "goal": 200},
+    {"name": "GeeksforGeeks", "slug": "geeksforgeeks", "url": "", "handle": "", "solved": null, "goal": 200},
+    {"name": "HackerRank", "slug": "hackerrank", "url": "", "handle": "", "solved": null, "goal": 100}
+  ],
+  "projects": [
+    {"name": "SecurityAI", "repo": "AI-Powered-Malware-and-Phishing-Detection-System-Using-Google-Gemini", "desc": "Gemini-powered phishing and malware risk analysis for URLs and text files.", "lang": "TypeScript", "tech": [["React","react"],["Express","express"],["Gemini","googlegemini"],["JWT","jsonwebtokens"]]},
+    {"name": "Learning Management System", "repo": "learning-management-system", "desc": "Role-based LMS with timed quizzes, live attendance and 128 backend tests.", "lang": "JavaScript", "tech": [["React","react"],["Node.js","nodedotjs"],["MongoDB","mongodb"],["Socket.IO","socketdotio"]]},
+    {"name": "MarketSphere", "repo": "Marketsphere-Multi-vendor-Marketplace", "desc": "Multi-vendor marketplace with split checkout, 18% GST and a double-entry ledger.", "lang": "TypeScript", "tech": [["React","react"],["Express","express"],["MongoDB","mongodb"],["Zod","zod"]]},
+    {"name": "StockPulse", "repo": "StockPulse-Real-Time-Inventory-Manufacturing-Orders-Business-Management-SaaS", "desc": "Multi-tenant inventory, manufacturing, sales orders and GST invoicing SaaS.", "lang": "JavaScript", "tech": [["Next.js","nextdotjs"],["React","react"],["Node.js","nodedotjs"]]}
+  ],
+  "links": {
+    "email": "vignesh.swe.dev@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vignesh-swe-dev/",
+    "substack": "https://substack.com/@vigneshswedev",
+    "portfolio": "https://vignesh-swe-devgithubio.vercel.app/"
+  },
+  "footer": "Thanks for stopping by — let’s build something that scales."
+}
