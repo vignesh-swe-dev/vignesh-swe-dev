@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile/cards/stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, HTML5, CSS, React, Next.js, Vite, Tailwind CSS, Bootstrap, Recharts, Python, Node.js, Express, Flask, Socket.IO, REST APIs, MySQL, MongoDB, Zod, Gemini API, JWT, bcrypt, Role-based access, Rate limiting, Git, GitHub, Postman, MySQL Workbench, pytest, AWS Cloud Essentials" />
+  <img src="./profile/cards/stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, HTML5, CSS, React, Next.js, Vite, Tailwind CSS, Bootstrap, Recharts, Python, Node.js, Express, Flask, Socket.IO, REST APIs, MySQL, MongoDB, Zod,JWT, bcrypt, Role-based access, Rate limiting, Git, GitHub, Postman, MySQL Workbench, pytest, AWS Cloud Essentials" />
 </p>
 
 <p align="center">
